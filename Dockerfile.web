@@ -20,4 +20,4 @@ ENV NODE_ENV=production
 ENV PORT=10000
 COPY --from=build /app/.next/standalone ./
 EXPOSE 10000
-CMD ["node",".next/standalone/server.js"]
+CMD ["node","server.js"]

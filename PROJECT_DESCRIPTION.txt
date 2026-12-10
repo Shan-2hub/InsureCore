@@ -1,0 +1,9 @@
+• Full-stack insurance policy, underwriting and claims platform for an educational assessment using synthetic data.
+• Frontend: Next.js 15, React 19, TypeScript and role-aware workspaces.
+• Backend: Node.js 22, Express, Zod, JWT authentication and RBAC.
+• PostgreSQL 16 stores users, products, quotes, policies, claims, assessments, appeals, settlements and audit history.
+• Decimal-safe, rule-versioned premium calculations with validated inputs.
+• Claims workflow: submission, assignment, assessment, decision, appeal and settlement with transactional safeguards.
+• FastAPI analytics provides descriptive claim volume, status and processing-time insights.
+• Docker Compose, Redis, GitHub Actions, Postman and Render deployment configuration.
+• Payment, identity and messaging adapters remain sandbox/mock; this is not a live insurance service.

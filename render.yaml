@@ -65,6 +65,14 @@ services:
       - key: NEXT_PUBLIC_API_URL
         value: https://insurecore-api.onrender.com/api/v1
 
+  - type: keyvalue
+    name: insurecore-redis
+    plan: free
+    region: singapore
+    maxmemoryPolicy: noeviction
+    persistenceMode: off
+    ipAllowList: []
+
 databases:
   - name: insurecore-postgres
     plan: free
@@ -72,14 +80,4 @@ databases:
     postgresMajorVersion: "16"
     databaseName: insurecore_postgres
     user: insurecore_postgres_user
-    ipAllowList: []
-
-# Render free Key Value instances are ephemeral; this resource is deliberately
-# separated from PostgreSQL and is not used as a durable source of truth.
-  - name: insurecore-redis
-    type: keyvalue
-    plan: free
-    region: singapore
-    maxmemoryPolicy: noeviction
-    persistenceMode: off
     ipAllowList: []

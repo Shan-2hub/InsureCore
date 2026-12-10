@@ -8,6 +8,8 @@ RUN cat /tmp/source-parts/part* > /tmp/source.b64 \
  && cp -a /tmp/source/InsureCore/api/. /app/ \
  && mkdir -p /app/uploads \
  && rm -rf /tmp/source /tmp/source.zip /tmp/source.b64 /tmp/source-parts
+RUN npm install --omit=dev --no-audit --no-fund
 ENV NODE_ENV=production
+ENV PORT=10000
 EXPOSE 10000
 CMD ["npm","start"]

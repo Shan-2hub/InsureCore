@@ -7,7 +7,7 @@ RUN cat /tmp/source-parts/part* > /tmp/source.b64 \
  && unzip -q /tmp/source.zip -d /tmp/source \
  && cp -a /tmp/source/InsureCore/web/. /app/ \
  && rm -rf /tmp/source /tmp/source.zip /tmp/source.b64 /tmp/source-parts
-ARG NEXT_PUBLIC_API_URL=https://insurecore-api.onrender.com/api/v1
+ARG NEXT_PUBLIC_API_URL=https://insurecore-api-4a8t.onrender.com/api/v1
 ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
 RUN npm install \
  && npm run build \

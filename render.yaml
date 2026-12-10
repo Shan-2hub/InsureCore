@@ -63,7 +63,7 @@ services:
     autoDeploy: true
     envVars:
       - key: NEXT_PUBLIC_API_URL
-        value: https://insurecore-api.onrender.com/api/v1
+        value: https://insurecore-api-4a8t.onrender.com/api/v1
 
   - type: keyvalue
     name: insurecore-redis
